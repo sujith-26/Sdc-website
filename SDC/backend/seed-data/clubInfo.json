@@ -1,0 +1,25 @@
+{
+  "name": "Self Development Club",
+  "shortName": "SDC",
+  "college": "Kongu Engineering College",
+  "location": "Erode, Tamil Nadu",
+  "motto": "Believe in Yourself",
+  "description": "Self Development Club of KEC, Erode is one of the pioneer clubs of the institution that explores and brings forth the gems of talents lying unbeknownst to the world. The sole motto of the club is to BELIEVE IN YOURSELF.",
+  "about": "SDC is a vibrant student-run club at Kongu Engineering College dedicated to empowering students through workshops, seminars, guest lectures, and collaborative learning experiences. Since 2015, SDC has hosted 85+ events, welcomed 50+ guest speakers, and nurtured 120+ active members across departments.",
+  "vision": "To create a community of confident, skilled, and self-aware individuals who lead with purpose and inspire positive change.",
+  "mission": "Empower students through personal development workshops, leadership training, technical and non-technical events, and peer-to-peer learning opportunities.",
+  "founded": 2015,
+  "logo": "/uploads/logo/sdc-logo.png",
+  "socialLinks": {
+    "instagram": "https://www.instagram.com/sdc_kec",
+    "linkedin": "https://www.linkedin.com/company/sdc-kec",
+    "github": "https://github.com/sdc-kec",
+    "email": "sdc@kongu.edu"
+  },
+  "stats": {
+    "yearsOfExcellence": 10,
+    "totalGuests": 50,
+    "totalEvents": 85,
+    "totalMembers": 120
+  }
+}

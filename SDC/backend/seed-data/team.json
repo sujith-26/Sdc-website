@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Dr. N. Prakash",
+    "role": "Faculty Advisor",
+    "department": "MBA",
+    "year": "Faculty",
+    "image": "/uploads/team/1.PRAKASH SIR.jpg",
+    "order": 1
+  },
+  {
+    "name": "Dr. S. Kavitha Bharathi",
+    "role": "Faculty Advisor",
+    "department": "CT-UG",
+    "year": "Faculty",
+    "image": "/uploads/team/KavithaMam.jpeg",
+    "order": 2
+  },
+  {
+    "name": "S. Devaprakash",
+    "role": "Secretary",
+    "department": "MECH",
+    "year": "3",
+    "image": "/uploads/team/3.DEVAPRAKASH S.JPG",
+    "order": 3
+  },
+  {
+    "name": "S. Kavya",
+    "role": "Vice President",
+    "department": "CSE",
+    "year": "3",
+    "image": "/uploads/team/4.KAVYA S.jpg",
+    "order": 4
+  },
+  {
+    "name": "B. Ram Akaashu",
+    "role": "Treasurer",
+    "department": "CSE",
+    "year": "3",
+    "image": "/uploads/team/5.RAM AKAASHU B.JPG",
+    "order": 5
+  },
+  {
+    "name": "B. Sanjay",
+    "role": "Lead",
+    "department": "CSE",
+    "year": "3",
+    "image": "/uploads/team/6.SANJAY B.JPG",
+    "order": 6
+  },
+  {
+    "name": "R. Kavin Kumar",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/7.KAVIN KUMAR R.jpg",
+    "order": 7
+  },
+  {
+    "name": "A. R. Jaiaakash",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/8.JAIAAKASH AR.JPG",
+    "order": 8
+  },
+  {
+    "name": "Saran",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/9.SARAN.JPG",
+    "order": 9
+  },
+  {
+    "name": "M. Dhinuvarsha",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/10.DHINUVARSHA M.jpeg",
+    "order": 10
+  },
+  {
+    "name": "R. G. Thanya",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/11.THANYA R G.jpg",
+    "order": 11
+  },
+  {
+    "name": "M. S. Theebaseharan",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/12.THEEBASEHARAN M S.JPG",
+    "order": 12
+  },
+  {
+    "name": "S. Thaniyaarrshinii",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/13.THANIYAARRSHINII S.jpg",
+    "order": 13
+  },
+  {
+    "name": "J. Subith",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/14.SUBITH J.jpg",
+    "order": 14
+  },
+  {
+    "name": "Gokulan",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/15.GOKULAN.jpg",
+    "order": 15
+  },
+  {
+    "name": "J. Varshaa",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/16.VARSHAA J.jpeg",
+    "order": 16
+  },
+  {
+    "name": "Kaniga",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/17.KANIGA.JPG",
+    "order": 17
+  },
+  {
+    "name": "Sujith",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/18.Sujith.JPG",
+    "order": 18
+  },
+  {
+    "name": "S. Abarna",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/19.ABARNA S.jpg",
+    "order": 19
+  },
+  {
+    "name": "R. Dharanesh",
+    "role": "Member",
+    "department": "CSE",
+    "year": "2",
+    "image": "/uploads/team/20.DHARANESH R.jpg",
+    "order": 20
+  }
+]

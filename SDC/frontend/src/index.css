@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-900: #0a0a0f;
+  --color-dark-800: #12121a;
+  --color-dark-700: #1a1a27;
+  --color-dark-600: #252536;
+  --color-dark-500: #363649;
+  --color-dark-400: #4a4a62;
+  --color-accent: #6366f1;
+  --color-accent-light: #818cf8;
+  --color-accent-dark: #4f46e5;
+  --color-glow: #6366f180;
+
+  /* ── Consistent animation timings ── */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+  --duration-slower: 600ms;
+}
+
+/* Smooth transitions for theme switching */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-white text-gray-900 transition-colors duration-300;
+}
+
+html.dark body {
+  @apply bg-dark-900 text-gray-100;
+}
+
+/* Accessible focus-visible outlines */
+*:focus-visible {
+  @apply outline-2 outline-offset-2 outline-accent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  @apply bg-dark-800;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  @apply bg-dark-500 rounded-full;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  @apply bg-dark-400;
+}
+
+/* Selection color */
+::selection {
+  @apply bg-accent/30 text-white;
+}
+
+html.dark ::selection {
+  @apply bg-accent/40;
+}
+
+/* ── Home page animations ── */
+@keyframes blob {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  25% { transform: translate(30px, -40px) scale(1.05); }
+  50% { transform: translate(-20px, 20px) scale(0.95); }
+  75% { transform: translate(20px, 30px) scale(1.03); }
+}
+
+.animate-blob {
+  animation: blob 8s ease-in-out infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.animate-gradient-shift {
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease infinite;
+}
+
+/* ── Shared page section rhythm ──
+   All public pages should use these for consistent vertical spacing */
+.page-section {
+  @apply min-h-screen bg-gradient-to-b from-gray-50 via-white to-gray-50;
+}
+
+html.dark .page-section {
+  @apply from-dark-900 via-dark-900 to-dark-900;
+}
+
+.page-container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24;
+}
